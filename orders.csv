@@ -1,0 +1,26 @@
+order_id,order_date,user_id,city,membership,restaurant_id,restaurant_name,cuisine,rating,order_amount
+1,05-01-2023,101,Hyderabad,Gold,201,Spice Villa,Indian,4.3,450
+2,10-01-2023,102,Bangalore,Regular,202,Dragon Bowl,Chinese,4.1,380
+3,14-02-2023,103,Chennai,Gold,203,Pasta Palace,Italian,4.6,720
+4,02-03-2023,104,Pune,Regular,204,Taco Town,Mexican,3.9,310
+5,18-03-2023,101,Hyderabad,Gold,201,Spice Villa,Indian,4.3,520
+6,09-04-2023,105,Bangalore,Gold,202,Dragon Bowl,Chinese,4.1,610
+7,21-04-2023,106,Chennai,Regular,205,Ruchi Foods Chinese,Chinese,3.5,290
+8,11-05-2023,107,Pune,Gold,203,Pasta Palace,Italian,4.6,840
+9,01-06-2023,108,Hyderabad,Regular,206,Grand Cafe Punjabi,Indian,4,260
+10,19-06-2023,109,Bangalore,Gold,207,Grand Restaurant South Indian,Indian,4.7,930
+11,07-07-2023,101,Hyderabad,Gold,201,Spice Villa,Indian,4.3,610
+12,15-07-2023,110,Chennai,Regular,205,Ruchi Foods Chinese,Chinese,3.5,300
+13,03-08-2023,111,Pune,Gold,203,Pasta Palace,Italian,4.6,880
+14,26-08-2023,112,Bangalore,Regular,204,Taco Town,Mexican,3.9,340
+15,09-09-2023,103,Chennai,Gold,203,Pasta Palace,Italian,4.6,760
+16,04-10-2023,113,Hyderabad,Regular,206,Grand Cafe Punjabi,Indian,4,280
+17,17-10-2023,114,Bangalore,Gold,207,Grand Restaurant South Indian,Indian,4.7,990
+18,12-11-2023,115,Pune,Regular,204,Taco Town,Mexican,3.9,360
+19,28-11-2023,101,Hyderabad,Gold,201,Spice Villa,Indian,4.3,570
+20,20-12-2023,107,Pune,Gold,203,Pasta Palace,Italian,4.6,910
+21,25-02-2023,116,Chennai,Regular,205,Ruchi Mess Multicuisine,Indian,3.6,250
+22,30-05-2023,117,Bangalore,Gold,202,Dragon Bowl,Chinese,4.1,650
+23,14-09-2023,118,Hyderabad,Regular,206,Grand Cafe Punjabi,Indian,4,300
+24,05-12-2023,119,Chennai,Gold,203,Pasta Palace,Italian,4.6,870
+25,22-06-2023,120,Pune,Regular,204,Taco Town,Mexican,3.9,330
